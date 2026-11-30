@@ -8,13 +8,13 @@
 <meta name="theme-color" content="#013570">
 <link rel="stylesheet" href="styles.css"><style>html, body { margin: 0; } html { background: #fcfbfa; }</style><style>
 html, body, #root { margin: 0; min-height: 100%; }
-body { background: var(--ds-page); }
+body { background: var(--ds-page); color: var(--dx-ink); }
 .file-nav { display: flex; flex-wrap: wrap; gap: 20px; border-bottom: 1px solid var(--ds-hairline); }
 .file-nav a { padding: 10px 0; color: var(--ds-ink-2); text-decoration: none; }
 .file-nav a[aria-current="page"] { color: var(--ds-ink); box-shadow: inset 0 -1px 0 var(--ds-ink); }
 @media (max-width: 600px) { .file-nav a { display: inline-flex; align-items: center; min-height: 44px; } }
 
-.dx-top { display: flex; align-items: center; justify-content: flex-end; background: linear-gradient(135deg, #2a86b0, #3f9fc2); color: #fff; padding: 10px 16px; border-radius: 12px 12px 0 0; }
+.dx-top { display: flex; align-items: center; justify-content: flex-end; position: relative; background: var(--dx-topbg); color: var(--dx-topink); box-shadow: inset 0 -3px 0 var(--dx-gold); padding: 10px 16px; border-radius: 12px 12px 0 0; }
 .dx-brandrow { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; width: 100%; }
 .dx-brandrow .dx-brand { text-align: center; white-space: nowrap; }
 .dx-brandrow .dx-logo { justify-self: start; } .dx-parklogo { justify-self: end; height: 68px; width: auto; }
@@ -23,36 +23,36 @@ body { background: var(--ds-page); }
 .dx-logo { height: 54px; width: auto; background: #fff; border-radius: 8px; padding: 3px; }
 .dx-hero { background-size: cover; background-position: center; color: #fff; padding: 40px 20px 32px; border-radius: 0 0 12px 12px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 .dx-kicker { margin: 0; color: #ffd34d; font-weight: 700; background: rgba(1,30,70,.82); padding: 4px 10px; border-radius: 6px; text-shadow: 0 1px 2px rgba(0,0,0,.5); }
-.dx-title { margin: 0; font-size: 30px; line-height: 1.35; font-weight: 700; background: rgba(1,30,70,.72); padding: 6px 14px; border-radius: 10px; text-shadow: 0 2px 4px rgba(0,0,0,.6); }
+.dx-title { margin: 0; font-size: 30px; line-height: 1.35; font-weight: 700; background: rgba(1,30,70,.72); padding: 6px 14px; border-radius: 10px; text-shadow: 0 2px 4px rgba(0,0,0,.6); text-align: center; text-wrap: balance; align-self: stretch; }
 .dx-sub { margin: 0; font-size: 17px; line-height: 1.7; font-weight: 500; color: #fff; background: rgba(1,30,70,.72); padding: 8px 14px; border-radius: 10px; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
 .dx-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 18px; background: #ffc928; box-shadow: 0 2px 6px rgba(0,0,0,.15); color: #013570; font-weight: 600; border-radius: 4px; text-decoration: none; }
 .dx-wa { display: flex; flex-wrap: nowrap; gap: 6px; width: 100%; }
 .dx-wa .dx-btn { flex: 1 1 0; min-width: 0; padding: 0 4px; gap: 4px; font-size: 13px; white-space: nowrap; }
 @media (max-width: 359px) { .dx-wa .dx-btn { font-size: 10.5px; padding: 0 1px; gap: 2px; letter-spacing: -.2px; } }
-.dx-h { font-size: 21px; margin: 28px 0 12px; color: #013570; }
-.dx-h1 { font-size: 28px; margin: 12px 0; color: #013570; line-height: 1.35; }
+.dx-h { font-size: 21px; margin: 28px 0 12px; color: var(--dx-hx); }
+.dx-h1 { font-size: 28px; margin: 12px 0; color: var(--dx-hx); line-height: 1.35; }
 .dx-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
-.dx-card { border: 1px solid #dfe6f0; border-top: 3px solid #f5b400; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
-.dx-card p { margin: 0; color: #585254; }
-.dx-main { border-color: #013570; background: #eef3fa; }
-.dx-badge { display: inline-block; align-self: flex-start; background: #f5b400; color: #013570; font-weight: 600; font-size: 13px; padding: 2px 10px; border-radius: 999px; }
-.dx-price { color: #013570; font-weight: 600; font-size: 18px; }
+.dx-card { border: 1px solid var(--dx-cardline); border-top: 3px solid var(--dx-gold); background: var(--dx-cardbg); border-radius: 8px; padding: 14px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.dx-card p { margin: 0; color: var(--dx-ink2); }
+.dx-main { border-color: var(--dx-mainline); background: var(--dx-mainbg); }
+.dx-badge { display: inline-block; align-self: flex-start; background: var(--dx-badgebg); color: var(--dx-badgeink); font-weight: 600; font-size: 13px; padding: 2px 10px; border-radius: 999px; }
+.dx-price { color: var(--dx-price); font-weight: 600; font-size: 18px; }
 .dx-sm { min-height: 44px; }
 .dx-p { margin: 0 0 12px; }
-.dx-back { display: inline-flex; align-items: center; min-height: 44px; color: #013570; font-weight: 600; text-decoration: none; margin-top: 8px; }
-.dx-offer { background: #eef3fa; border: 1px solid #013570; border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 4px; margin: 12px 0; }
-.dx-offer strong { color: #013570; font-size: 24px; }
+.dx-back { display: inline-flex; align-items: center; min-height: 44px; color: var(--dx-hx); font-weight: 600; text-decoration: none; margin-top: 8px; }
+.dx-offer { background: var(--dx-offerbg); border: 1px solid var(--dx-offerline); border-radius: 8px; padding: 14px; display: flex; flex-direction: column; gap: 4px; margin: 12px 0; }
+.dx-offer strong { color: var(--dx-price); font-size: 24px; }
 .dx-facts { margin: 16px 0 0; display: flex; flex-direction: column; }
-.dx-fact { display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-bottom: 1px solid #eae9ea; }
-.dx-fact dt { color: #585254; font-size: 13px; }
+.dx-fact { display: flex; flex-direction: column; gap: 2px; padding: 12px 0; border-bottom: 1px solid var(--dx-factline); }
+.dx-fact dt { color: var(--dx-ink2); font-size: 13px; }
 .dx-fact dd { margin: 0; font-weight: 600; }
-.dx-contact { background: linear-gradient(160deg, #2a86b0, #3a9bbd); border-radius: 12px; padding: 8px 20px 24px; margin-top: 28px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
-.dx-light { color: #fff; margin: 12px 0 0; }
+.dx-contact { background: var(--dx-contactbg); color: var(--dx-contactink); border-radius: 12px; padding: 8px 20px 24px; margin-top: 28px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.dx-light { color: inherit; margin: 12px 0 0; }
 .dx-small { margin: 0; font-size: 14px; }
 .dx-walabel { width: 100%; }
 @media (min-width: 768px) { .dx-grid { grid-template-columns: 1fr 1fr; } .dx-title { font-size: 40px; } .dx-fact { flex-direction: row; gap: 24px; } .dx-fact dt { width: 180px; flex: none; } }
 .dx-tel { color: inherit; text-decoration: underline; }
-.dx-contact .dx-tel { color: #fff; }
+.dx-contact .dx-tel { color: inherit; }
 
 /* Hides Christmas decorations unless .dx-xmas is present */
 .dx-deco { display: none; }
@@ -80,13 +80,13 @@ body { background: var(--ds-page); }
 @keyframes dx-snow { to { background-position: 10px 90px, 30px 190px, 70px 190px; } }
 @media (prefers-reduced-motion: reduce) { .dx-xmas .dx-hero::after { animation: none; } }
 .dx-xmas .dx-hero > * { position: relative; z-index: 1; }
-.dx-xmas .dx-badge { background: #c8102e; color: #fff; }
-.dx-xmas .dx-main { border-color: #1f7a45; background: #f1f8f3; border-top: 3px solid #c8102e; }
-.dx-xmas .dx-offer { border-color: #1f7a45; background: #f1f8f3; border-top: 4px solid #c8102e; }
-.dx-xmas .dx-offer strong { color: #c8102e; }
-.dx-xmas .dx-price { color: #c8102e; }
+.dx-xmas .dx-badge { background: var(--dx-xbadgebg); color: var(--dx-xbadgeink); }
+.dx-xmas .dx-main { border-color: var(--dx-mainline); background: var(--dx-mainbg); border-top: 3px solid #c8102e; }
+.dx-xmas .dx-offer { border-color: var(--dx-mainline); background: var(--dx-offerbg); border-top: 4px solid #c8102e; }
+.dx-xmas .dx-offer strong { color: var(--dx-offerstrong); }
+.dx-xmas .dx-price { color: var(--dx-offerstrong); }
 .dx-xmas .dx-h { position: relative; }
-.dx-xmas .dx-contact { background: linear-gradient(160deg, #2a86b0, #3a9bbd); border-top: 4px solid #c8102e; }
+.dx-xmas .dx-contact { background: var(--dx-contactbg); color: var(--dx-contactink); border-top: 4px solid #c8102e; }
 
 .dx-xmas .dx-deco { display: block; pointer-events: none; }
 .dx-xmas .dx-canes { position: absolute; top: calc(100% - 6px); left: 0; width: 100%; height: 40px; }
@@ -98,4 +98,47 @@ body { background: var(--ds-page); }
 .dx-xmas .dx-contact { position: relative; }
 .dx-xmas .dx-contacttree { position: absolute; left: 14px; bottom: 6px; width: 40px; height: 50px; }
 .dx-xmas .dx-contact { padding-bottom: 60px; }
-</style></head><body><main dir="rtl" lang="ar" class="file-card" data-width="fluid"><div class="dx-xmas"><div class="dx-top"><div class="dx-brandrow" dir="ltr"><img class="dx-logo" src="images/logo.jpg" alt="شعار دريم اليكس"/><strong class="dx-brand">Dream Alex</strong><img class="dx-parklogo" src="images/parklogo.png" alt="شعار دريم بارك"/></div><span class="dx-deco dx-canes" aria-hidden="true"><svg class="dx-deco dx-c1" viewBox="0 0 28 46" aria-hidden="true" focusable="false"><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round"></path><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4 6" stroke-linecap="butt"></path></svg><svg class="dx-deco dx-c2" viewBox="0 0 28 46" aria-hidden="true" focusable="false"><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round"></path><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4 6" stroke-linecap="butt"></path></svg><svg class="dx-deco dx-c3" viewBox="0 0 28 46" aria-hidden="true" focusable="false"><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round"></path><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4 6" stroke-linecap="butt"></path></svg></span></div><a href="index.html" class="dx-back">كل الرحلات</a><span class="dx-badge">عرض الكريسماس</span><h1 class="dx-h1">دريم بارك + مول مصر</h1><p class="dx-p">يوم كامل من اللعب والفسحة في دريم بارك ومول مصر، كل جمعة من إسكندرية.</p><div class="dx-offer"><span>عرض الكريسماس</span><strong>495 جنيه للفرد</strong><span>العرض لحد 31 ديسمبر 2026، وبعده السعر 525 جنيه للفرد</span></div><dl class="dx-facts"><div class="dx-fact"><dt>السعر</dt><dd>495 جنيه للفرد (عرض الكريسماس)</dd></div><div class="dx-fact"><dt>مدة العرض</dt><dd>لحد 31 ديسمبر 2026</dd></div><div class="dx-fact"><dt>السعر بعد العرض</dt><dd>525 جنيه للفرد</dd></div><div class="dx-fact"><dt>الميعاد</dt><dd>كل يوم جمعة</dd></div><div class="dx-fact"><dt>التجمع</dt><dd>القائد إبراهيم، الساعة 7 الصبح</dd></div><div class="dx-fact"><dt>العودة</dt><dd>11 بالليل</dd></div><div class="dx-fact"><dt>الأطفال</dt><dd>تحت 3 سنين مجانًا، ومن 3 سنين بيدفع كامل</dd></div><div class="dx-fact"><dt>الانتقالات</dt><dd>أوتوبيسات مكيفة</dd></div></dl><h2 class="dx-h">فروعنا</h2><div class="dx-grid"><div class="dx-card"><strong>العصافرة بحري</strong><p>22 شارع سلمان الفارسي، متفرع من جمال عبد الناصر</p></div><div class="dx-card"><strong>العجمي</strong><p>البيطاش، مول عجمي ستار</p></div></div><section class="dx-contact"><svg class="dx-deco dx-contacttree" viewBox="0 0 80 100" aria-hidden="true" focusable="false"><polygon points="40,4 44,16 57,16 47,24 51,36 40,28 29,36 33,24 23,16 36,16" fill="#f5b400" transform="translate(0,-2) scale(1) translate(0,0)" opacity="0"></polygon><polygon points="40,10 62,40 18,40" fill="#1f7a45"></polygon><polygon points="40,26 68,62 12,62" fill="#238a50"></polygon><polygon points="40,46 74,86 6,86" fill="#1f7a45"></polygon><rect x="35" y="86" width="10" height="11" fill="#7a4a21"></rect><polygon points="40,0 43,8 51,8 45,13 47,21 40,16 33,21 35,13 29,8 37,8" fill="#f5b400"></polygon><circle cx="40" cy="36" r="3.2" fill="#c8102e"></circle><circle cx="30" cy="56" r="3.4" fill="#f5b400"></circle><circle cx="50" cy="52" r="3.2" fill="#5fb4ff"></circle><circle cx="22" cy="78" r="3.4" fill="#c8102e"></circle><circle cx="42" cy="72" r="3.2" fill="#f5b400"></circle><circle cx="58" cy="80" r="3.4" fill="#5fb4ff"></circle></svg><h2 class="dx-h dx-light">احجز مكانك دلوقتي</h2><p class="dx-light">الأماكن محدودة. اختار الرقم اللي تحب تكلمه على واتساب:</p><div class="dx-wa"><a class="dx-btn" href="https://wa.me/201000068220">واتساب <bdi>01000068220</bdi></a><a class="dx-btn" href="https://wa.me/201550802060">واتساب <bdi>01550802060</bdi></a></div><p class="dx-light dx-small">أو اتصل: <a class="dx-tel" href="tel:01000068220"><bdi>01000068220</bdi></a> و <a class="dx-tel" href="tel:01550802060"><bdi>01550802060</bdi></a></p></section></div><footer class="file-closing">دريم اليكس، فرع العصافرة بحري وفرع العجمي، للحجز <span style="white-space:nowrap"><a class="dx-tel" href="tel:01000068220"><bdi>01000068220</bdi></a> و <a class="dx-tel" href="tel:01550802060"><bdi>01550802060</bdi></a></span></footer></main></body></html>
+
+.dx-badgerow { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; }
+.dx-xmas .dx-badgetree { display: block; width: 26px; height: 32px; flex: none; }
+.dx-xmas .dx-badge { align-self: auto; }
+
+.dx-top .dx-brand { color: inherit; }
+.dx-tl { display: block; text-align: center; }
+.dx-title { font-size: 28px; }
+@media (max-width: 359px) { .dx-title { font-size: 20.5px; } }
+@media (min-width: 768px) { .dx-title { font-size: 40px; } }
+
+/* ===== Theme: light default, dark with [data-theme="dark"] ===== */
+:root {
+  --dx-page:#fcfbfa; --dx-ink:#2f2c2e; --dx-ink2:#585254;
+  --dx-cardbg:#ffffff; --dx-cardline:#dfe6f0;
+  --dx-hx:#013570; --dx-price:#013570; --dx-factline:#eae9ea;
+  --dx-gold:#f5b400; --dx-badgebg:#f5b400; --dx-badgeink:#013570; --dx-xbadgebg:#c8102e; --dx-xbadgeink:#ffffff;
+  --dx-mainbg:#f1f8f3; --dx-mainline:#1f7a45;
+  --dx-offerbg:#f1f8f3; --dx-offerline:#1f7a45; --dx-offerstrong:#c8102e;
+  --dx-topbg:linear-gradient(180deg, #ffffff, #fff4d6); --dx-topink:#013570;
+  --dx-contactbg:linear-gradient(180deg, #ffffff, #ffe9a8); --dx-contactink:#013570;
+}
+html[data-theme="dark"] {
+  --dx-page:#0c1c33; --dx-ink:#eaf2fb; --dx-ink2:#b9c9da;
+  --dx-cardbg:#122a45; --dx-cardline:#2c4666;
+  --dx-hx:#ffd34d; --dx-price:#ffd34d; --dx-factline:#27405f;
+  --dx-badgebg:#f5b400; --dx-badgeink:#232a40; --dx-xbadgebg:#f5b400; --dx-xbadgeink:#232a40;
+  --dx-mainbg:#122a45; --dx-mainline:#2e9d57;
+  --dx-offerbg:#122a45; --dx-offerline:#2e9d57; --dx-offerstrong:#ff5a6a;
+  --dx-topbg:linear-gradient(180deg, #081426, #12283f); --dx-topink:#ffffff;
+  --dx-contactbg:linear-gradient(180deg, #0a1a30, #16324f); --dx-contactink:#ffffff;
+}
+html[data-theme="dark"] { background: var(--dx-page); }
+html[data-theme="dark"] body {
+  --ds-page: var(--dx-page); --ds-card: var(--dx-cardbg); --ds-panel: var(--dx-cardbg);
+  --ds-hairline: var(--dx-cardline); --ds-ink: var(--dx-ink); --ds-ink-2: var(--dx-ink2);
+}
+.dx-themebtn { position: fixed; inset-inline-start: 12px; bottom: 12px; z-index: 50; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1.5px solid #f5b400; background: #013570; color: #ffffff; cursor: pointer; padding: 0; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+html[data-theme="dark"] .dx-themebtn { position: fixed; inset-inline-start: 12px; bottom: 12px; z-index: 50; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1.5px solid #f5b400; background: #013570; color: #ffffff; cursor: pointer; padding: 0; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.dx-themebtn svg { width: 22px; height: 22px; }
+.dx-ic-sun { display: none; }
+html[data-theme="dark"] .dx-ic-sun { display: block; }
+html[data-theme="dark"] .dx-ic-moon { display: none; }
+</style></head><body><main dir="rtl" lang="ar" class="file-card" data-width="fluid"><div class="dx-xmas"><div class="dx-top"><button type="button" id="dxThemeBtn" class="dx-themebtn" aria-label="الوضع الليلي" title="الوضع الليلي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="dx-ic-moon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor" stroke="none"></path></g><g class="dx-ic-sun"><circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></g></svg></button><div class="dx-brandrow" dir="ltr"><img class="dx-logo" src="images/logo.jpg" alt="شعار دريم اليكس"/><strong class="dx-brand">Dream Alex</strong><img class="dx-parklogo" src="images/parklogo.png" alt="شعار دريم بارك"/></div><span class="dx-deco dx-canes" aria-hidden="true"><svg class="dx-deco dx-c1" viewBox="0 0 28 46" aria-hidden="true" focusable="false"><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round"></path><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4 6" stroke-linecap="butt"></path></svg><svg class="dx-deco dx-c2" viewBox="0 0 28 46" aria-hidden="true" focusable="false"><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round"></path><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4 6" stroke-linecap="butt"></path></svg><svg class="dx-deco dx-c3" viewBox="0 0 28 46" aria-hidden="true" focusable="false"><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round"></path><path d="M6 44 V14 a8 8 0 0 1 16 0" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="4 6" stroke-linecap="butt"></path></svg></span></div><a href="index.html" class="dx-back">كل الرحلات</a><span class="dx-badgerow"><span class="dx-badge">عرض الكريسماس</span><svg class="dx-deco dx-badgetree" viewBox="0 0 80 100" aria-hidden="true" focusable="false"><polygon points="40,4 44,16 57,16 47,24 51,36 40,28 29,36 33,24 23,16 36,16" fill="#f5b400" transform="translate(0,-2) scale(1) translate(0,0)" opacity="0"></polygon><polygon points="40,10 62,40 18,40" fill="#1f7a45"></polygon><polygon points="40,26 68,62 12,62" fill="#238a50"></polygon><polygon points="40,46 74,86 6,86" fill="#1f7a45"></polygon><rect x="35" y="86" width="10" height="11" fill="#7a4a21"></rect><polygon points="40,0 43,8 51,8 45,13 47,21 40,16 33,21 35,13 29,8 37,8" fill="#f5b400"></polygon><circle cx="40" cy="36" r="3.2" fill="#c8102e"></circle><circle cx="30" cy="56" r="3.4" fill="#f5b400"></circle><circle cx="50" cy="52" r="3.2" fill="#5fb4ff"></circle><circle cx="22" cy="78" r="3.4" fill="#c8102e"></circle><circle cx="42" cy="72" r="3.2" fill="#f5b400"></circle><circle cx="58" cy="80" r="3.4" fill="#5fb4ff"></circle></svg></span><h1 class="dx-h1">دريم بارك + مول مصر</h1><p class="dx-p">يوم كامل من اللعب والفسحة في دريم بارك ومول مصر، كل جمعة من إسكندرية.</p><div class="dx-offer"><span class="dx-badgerow"><span>عرض الكريسماس</span><svg class="dx-deco dx-badgetree" viewBox="0 0 80 100" aria-hidden="true" focusable="false"><polygon points="40,4 44,16 57,16 47,24 51,36 40,28 29,36 33,24 23,16 36,16" fill="#f5b400" transform="translate(0,-2) scale(1) translate(0,0)" opacity="0"></polygon><polygon points="40,10 62,40 18,40" fill="#1f7a45"></polygon><polygon points="40,26 68,62 12,62" fill="#238a50"></polygon><polygon points="40,46 74,86 6,86" fill="#1f7a45"></polygon><rect x="35" y="86" width="10" height="11" fill="#7a4a21"></rect><polygon points="40,0 43,8 51,8 45,13 47,21 40,16 33,21 35,13 29,8 37,8" fill="#f5b400"></polygon><circle cx="40" cy="36" r="3.2" fill="#c8102e"></circle><circle cx="30" cy="56" r="3.4" fill="#f5b400"></circle><circle cx="50" cy="52" r="3.2" fill="#5fb4ff"></circle><circle cx="22" cy="78" r="3.4" fill="#c8102e"></circle><circle cx="42" cy="72" r="3.2" fill="#f5b400"></circle><circle cx="58" cy="80" r="3.4" fill="#5fb4ff"></circle></svg></span><strong>495 جنيه للفرد</strong><span>العرض لحد 31 ديسمبر 2026، وبعده السعر 525 جنيه للفرد</span></div><dl class="dx-facts"><div class="dx-fact"><dt>السعر</dt><dd>495 جنيه للفرد (عرض الكريسماس)</dd></div><div class="dx-fact"><dt>مدة العرض</dt><dd>لحد 31 ديسمبر 2026</dd></div><div class="dx-fact"><dt>السعر بعد العرض</dt><dd>525 جنيه للفرد</dd></div><div class="dx-fact"><dt>الميعاد</dt><dd>كل يوم جمعة</dd></div><div class="dx-fact"><dt>التجمع</dt><dd>القائد إبراهيم، الساعة 7 الصبح</dd></div><div class="dx-fact"><dt>العودة</dt><dd>11 بالليل</dd></div><div class="dx-fact"><dt>الأطفال</dt><dd>تحت 3 سنين مجانًا، ومن 3 سنين بيدفع كامل</dd></div><div class="dx-fact"><dt>الانتقالات</dt><dd>أوتوبيسات مكيفة</dd></div></dl><h2 class="dx-h">فروعنا</h2><div class="dx-grid"><div class="dx-card"><strong>العصافرة بحري</strong><p>22 شارع سلمان الفارسي، متفرع من جمال عبد الناصر</p></div><div class="dx-card"><strong>العجمي</strong><p>البيطاش، مول عجمي ستار</p></div></div><section class="dx-contact"><svg class="dx-deco dx-contacttree" viewBox="0 0 80 100" aria-hidden="true" focusable="false"><polygon points="40,4 44,16 57,16 47,24 51,36 40,28 29,36 33,24 23,16 36,16" fill="#f5b400" transform="translate(0,-2) scale(1) translate(0,0)" opacity="0"></polygon><polygon points="40,10 62,40 18,40" fill="#1f7a45"></polygon><polygon points="40,26 68,62 12,62" fill="#238a50"></polygon><polygon points="40,46 74,86 6,86" fill="#1f7a45"></polygon><rect x="35" y="86" width="10" height="11" fill="#7a4a21"></rect><polygon points="40,0 43,8 51,8 45,13 47,21 40,16 33,21 35,13 29,8 37,8" fill="#f5b400"></polygon><circle cx="40" cy="36" r="3.2" fill="#c8102e"></circle><circle cx="30" cy="56" r="3.4" fill="#f5b400"></circle><circle cx="50" cy="52" r="3.2" fill="#5fb4ff"></circle><circle cx="22" cy="78" r="3.4" fill="#c8102e"></circle><circle cx="42" cy="72" r="3.2" fill="#f5b400"></circle><circle cx="58" cy="80" r="3.4" fill="#5fb4ff"></circle></svg><h2 class="dx-h dx-light">احجز مكانك دلوقتي</h2><p class="dx-light">الأماكن محدودة. اختار الرقم اللي تحب تكلمه على واتساب:</p><div class="dx-wa"><a class="dx-btn" href="https://wa.me/201000068220">واتساب <bdi>01000068220</bdi></a><a class="dx-btn" href="https://wa.me/201550802060">واتساب <bdi>01550802060</bdi></a></div><p class="dx-light dx-small">أو اتصل: <a class="dx-tel" href="tel:01000068220"><bdi>01000068220</bdi></a> و <a class="dx-tel" href="tel:01550802060"><bdi>01550802060</bdi></a></p></section></div><footer class="file-closing">دريم اليكس، فرع العصافرة بحري وفرع العجمي، للحجز <span style="white-space:nowrap"><a class="dx-tel" href="tel:01000068220"><bdi>01000068220</bdi></a> و <a class="dx-tel" href="tel:01550802060"><bdi>01550802060</bdi></a></span></footer></main><script>(function(){var d=document.documentElement;var b=document.getElementById("dxThemeBtn");function set(m){if(m==="dark"){d.setAttribute("data-theme","dark")}else{d.removeAttribute("data-theme")}if(b){b.setAttribute("aria-label",m==="dark"?"الوضع النهاري":"الوضع الليلي");b.title=b.getAttribute("aria-label")}}var s=null;try{s=localStorage.getItem("dx-theme")}catch(e){}if(s!=="dark"&&s!=="light"){s=d.getAttribute("data-theme")==="dark"?"dark":"light"}set(s);if(b){b.addEventListener("click",function(){var n=d.getAttribute("data-theme")==="dark"?"light":"dark";try{localStorage.setItem("dx-theme",n)}catch(e){}set(n)})}})();</script></body></html>
