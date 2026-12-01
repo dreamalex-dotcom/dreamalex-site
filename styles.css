@@ -1054,3 +1054,9 @@ button.file-compare-head { cursor: pointer; }
 }
 
 [lang|="ar"], [lang|="fa"], [lang|="ur"] { --file-tracking: 0; letter-spacing: 0; }
+
+/* trip program list (Africano / Port Said programs, Dec 1) */
+.dx-prog { margin: 0; padding: 4px 16px; list-style: none; background: var(--dx-card); border: 1px solid var(--dx-line); border-radius: 14px; display: flex; flex-direction: column; }
+.dx-prog li { position: relative; padding: 11px 26px 11px 0; border-bottom: 1px solid var(--dx-factline); color: var(--dx-ink); font-size: 15.5px; line-height: 1.7; }
+.dx-prog li:last-child { border-bottom: none; }
+.dx-prog li::before { content: ''; position: absolute; right: 4px; top: 19px; width: 8px; height: 8px; border-radius: 50%; background: var(--dx-primary); }
